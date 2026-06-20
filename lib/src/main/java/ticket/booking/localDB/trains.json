@@ -1,0 +1,157 @@
+[
+  {
+    "trainId": "101",
+    "trainName": "Rajdhani Express",
+    "trainNo": "12345",
+    "seats": [
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1]
+    ],
+    "stationTime": {
+      "mumbai": "08:00",
+      "surat": "11:00",
+      "vadodara": "13:00",
+      "delhi": "22:00"
+    },
+    "stationHault": [
+      "mumbai",
+      "surat",
+      "vadodara",
+      "delhi"
+    ]
+  },
+  {
+    "trainId": "102",
+    "trainName": "Laxmi Express",
+    "trainNo": "84035",
+    "seats": [
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1]
+    ],
+    "stationTime": {
+      "mumbai": "09:30",
+      "pune": "12:00",
+      "hyderabad": "19:00",
+      "chennai": "06:00"
+    },
+    "stationHault": [
+      "mumbai",
+      "pune",
+      "hyderabad",
+      "chennai"
+    ]
+  },
+  {
+    "trainId": "103",
+    "trainName": "Duronto Express",
+    "trainNo": "12951",
+    "seats": [
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1]
+    ],
+    "stationTime": {
+      "delhi": "07:00",
+      "jaipur": "11:00",
+      "ahmedabad": "18:00",
+      "mumbai": "23:00"
+    },
+    "stationHault": [
+      "delhi",
+      "jaipur",
+      "ahmedabad",
+      "mumbai"
+    ]
+  },
+  {
+    "trainId": "104",
+    "trainName": "Shatabdi Express",
+    "trainNo": "12009",
+    "seats": [
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1]
+    ],
+    "stationTime": {
+      "mumbai": "06:00",
+      "pune": "09:00",
+      "bangalore": "18:00"
+    },
+    "stationHault": [
+      "mumbai",
+      "pune",
+      "bangalore"
+    ]
+  },
+  {
+    "trainId": "105",
+    "trainName": "Konkan Express",
+    "trainNo": "16345",
+    "seats": [
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1]
+    ],
+    "stationTime": {
+      "mumbai": "05:30",
+      "goa": "14:00",
+      "mangalore": "20:00",
+      "kochi": "05:00"
+    },
+    "stationHault": [
+      "mumbai",
+      "goa",
+      "mangalore",
+      "kochi"
+    ]
+  },
+  {
+    "trainId": "106",
+    "trainName": "Deccan Queen",
+    "trainNo": "12123",
+    "seats": [
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1]
+    ],
+    "stationTime": {
+      "mumbai": "07:00",
+      "pune": "10:30"
+    },
+    "stationHault": [
+      "mumbai",
+      "pune"
+    ]
+  },
+  {
+    "trainId": "107",
+    "trainName": "Humsafar Express",
+    "trainNo": "22913",
+    "seats": [
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1],
+      [1,1,1,1,1,1]
+    ],
+    "stationTime": {
+      "ahmedabad": "08:00",
+      "vadodara": "10:00",
+      "surat": "12:00",
+      "mumbai": "16:00"
+    },
+    "stationHault": [
+      "ahmedabad",
+      "vadodara",
+      "surat",
+      "mumbai"
+    ]
+  }
+]
